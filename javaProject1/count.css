@@ -1,0 +1,28 @@
+#mylabel{
+    display: block;
+    text-align: center;
+    color: aqua;
+    font-size: 10cm;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+#allign{
+    text-align: center;
+    font-size: 2cm;
+
+}
+.modify{
+    padding: 5px;
+    font-size:1cm;
+    color: blanchedalmond;
+    background-color: black;
+    border-color: aqua;
+    border-radius: 2px;
+}
+#myh1{
+    background-color: blue;
+    color: azure;
+    border-style:solid;
+    border-color: black;
+    border-radius: 5px;
+}
